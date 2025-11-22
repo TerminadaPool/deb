@@ -1,0 +1,698 @@
+Package: cardano-cli
+Source: cardano-node
+Version: 10.5.3
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 178099
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), liblmdb0 (>= 0.9.7), libsecp256k1-2-iog (>= 0.3.2), libsodium23-iog (>= 1.0.18), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Filename: ./cardano-cli_10.5.3_arm64.deb
+Size: 26438636
+MD5sum: 868761aac2a1b13da682c7243c43f0e8
+SHA1: ae7d29ac497a584608d8ce84f1ca4208ee36c17d
+SHA256: 558367c1abc3035a1ac6dadc6b03059499946a69584f3a60e462496f04c7142b
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: CLI software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: cardano-cli
+Source: cardano-node
+Version: 10.5.3
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 145641
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), liblmdb0 (>= 0.9.7), libsecp256k1-2-iog (>= 0.3.2), libsodium23-iog (>= 1.0.18), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Filename: ./cardano-cli_10.5.3_amd64.deb
+Size: 24187892
+MD5sum: 7cf4b6ded7fa8379213d02255759139e
+SHA1: 93889de5ffb7380a765205ddab5c6ade1ecf25d6
+SHA256: e7b009c13c89ceaf66623f68335c3e50843ae2a0b08f8ea3970d688443c45db4
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: CLI software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: cardano-node
+Version: 10.5.3
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 169320
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), liblmdb0 (>= 0.9.7), libsecp256k1-2-iog (>= 0.3.2), libsodium23-iog (>= 1.0.18), libstdc++6 (>= 4.1.1), libsystemd0, zlib1g (>= 1:1.1.4), cardano-cli, adduser, curl, jq
+Filename: ./cardano-node_10.5.3_arm64.deb
+Size: 25751000
+MD5sum: 0fff5c9ff05b687520af18d966492642
+SHA1: 24cac2faefbabe4a0d4c30a25cd28fbbec89c610
+SHA256: 83eb041c6367ae713e3fd53c8f2892313ee7d29d9c152bc0a091e734289cd7ea
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: Node software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: cardano-node
+Version: 10.5.3
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 151916
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), liblmdb0 (>= 0.9.7), libsecp256k1-2-iog (>= 0.3.2), libsodium23-iog (>= 1.0.18), libstdc++6 (>= 4.1.1), libsystemd0, zlib1g (>= 1:1.1.4), cardano-cli, adduser, curl, jq
+Filename: ./cardano-node_10.5.3_amd64.deb
+Size: 25428916
+MD5sum: fd62d111e7d3f03870af0c25f6187e83
+SHA1: b1bfbeafda38aff1878f31d3397ef8cfc8eca907
+SHA256: db219b21d79f2a4a36dbd6a024364f2d0faffa4c3475aa2dc162a629850c62fa
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: Node software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: cardano-submit-api
+Source: cardano-node
+Version: 10.5.3
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 146371
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), liblmdb0 (>= 0.9.7), libsecp256k1-2-iog (>= 0.3.2), libsodium23-iog (>= 1.0.18), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Filename: ./cardano-submit-api_10.5.3_arm64.deb
+Size: 21760384
+MD5sum: 6bcfa32976e9ba1dc29b52c6f7a5ae75
+SHA1: db577c0dca6d316a180198a94a4fa0dd1438bc60
+SHA256: 46d9d56f8ace42cd6d00a7d1f578290801a1fd3f25c653d37354d506caf01b42
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: Submit api software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: cardano-submit-api
+Source: cardano-node
+Version: 10.5.3
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 128929
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), liblmdb0 (>= 0.9.7), libsecp256k1-2-iog (>= 0.3.2), libsodium23-iog (>= 1.0.18), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Filename: ./cardano-submit-api_10.5.3_amd64.deb
+Size: 21166152
+MD5sum: ebbd3d3df4092ccd7a14fa7bdfef1997
+SHA1: 4d8995199e917942a1ab04596172c2e10cdf20ed
+SHA256: a205683d584500106f31630e5f4d3871781415a2a2a6486d358788e9c6301f4f
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: Submit api software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: cardano-tracer
+Source: cardano-node
+Version: 10.5.3
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 57173
+Depends: libc6 (>= 2.34), libgmp10 (>= 2:6.3.0+dfsg), libstdc++6 (>= 4.1.1), libsystemd0, zlib1g (>= 1:1.1.4)
+Filename: ./cardano-tracer_10.5.3_arm64.deb
+Size: 8483660
+MD5sum: b86249b6a5521d439cf98d49fb903187
+SHA1: 9d227c93712eeda3c0753f6def3403f53a5f7ce9
+SHA256: 11850025560efebfada656cbd8f3d5978bb5e5c7d831c9a7bcdfe6aa6ccf19f4
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: Submit api software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: cardano-tracer
+Source: cardano-node
+Version: 10.5.3
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 41313
+Depends: libc6 (>= 2.34), libgmp10 (>= 2:6.3.0+dfsg), libstdc++6 (>= 4.1.1), libsystemd0, zlib1g (>= 1:1.1.4)
+Filename: ./cardano-tracer_10.5.3_amd64.deb
+Size: 7055776
+MD5sum: 63e2790c46cc80d3fd7ee62ae394687f
+SHA1: eaa9a51f9ee46f032983b61320df7bba4327d77e
+SHA256: 08fd034b5e3ed0ffdea4f7fb02ff667c59b53a69a3bb94146a31f5a225bb9491
+Section: misc
+Priority: optional
+Homepage: https://cardano.org
+Description: Submit api software for Cardano proof-of-stake blockchain
+ Blockchain platform for changemakers, innovators, and visionaries,
+ with the tools and technologies required to create possibility for many, as
+ well as the few, and bring about positive global change.
+ .
+ Cardano is a proof-of-stake blockchain platform: the first to be founded on
+ peer-reviewed research and developed through evidence-based methods. It
+ combines pioneering technologies to provide unparalleled security and
+ sustainability to decentralized applications, systems, and societies.
+ .
+ With a leading team of engineers, Cardano exists to redistribute power from
+ unaccountable structures to the margins, to individuals, and be an enabling
+ force for positive change and progress.
+
+Package: libblst-iog
+Version: 0.3.14
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 336
+Conflicts: libblst
+Replaces: libblst
+Provides: libblst
+Filename: ./libblst-iog_0.3.14_amd64.deb
+Size: 70696
+MD5sum: 0175301122b3593ad810c0eb0e4cc11b
+SHA1: 581ebeb898966f73fe4735af062f4f314d16d679
+SHA256: 8017cbef10131ac62ca13b07b4c91185525293f4079572555d0520f7dbe8b5f8
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/supranational/blst
+Description: Signature library focused on performance and security
+ blst (pronounced 'blast') is a BLS12-381 signature library focused on
+ performance and security. It is written in C and assembly.
+
+Package: libblst-iog
+Version: 0.3.14
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 412
+Conflicts: libblst
+Replaces: libblst
+Provides: libblst
+Filename: ./libblst-iog_0.3.14_arm64.deb
+Size: 71556
+MD5sum: 5e831ed82e7cb3c86d34665cb86b1298
+SHA1: 199fe2335704361cba14d18aa5d8b7982361c61b
+SHA256: 714dbd3d6635d0b5e8c8b76f04b0782c778380bb33599f7888f9c0158e8cdf1c
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/supranational/blst
+Description: Signature library focused on performance and security
+ blst (pronounced 'blast') is a BLS12-381 signature library focused on
+ performance and security. It is written in C and assembly.
+
+Package: libsecp256k1-2-iog
+Source: libsecp256k1-iog
+Version: 0.3.2
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 1191
+Depends: libc6 (>= 2.4)
+Conflicts: libsecp256k1-2
+Replaces: libsecp256k1-2
+Provides: libsecp256k1-2 (= 0.3.2)
+Filename: ./libsecp256k1-2-iog_0.3.2_amd64.deb
+Size: 1154336
+MD5sum: 3551c12cd05380dc89518a24a9d4ae1c
+SHA1: 7259730af5e5048d9ab663f3e978c579da9f088c
+SHA256: 52ba1ac0f561ab00cd0b34aa2bfefc75f920a2cbacc3647436a0f63c8ff30229
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/bitcoin/secp256k1
+Description: library for EC operations on curve secp256k1
+ An optimized C library for EC operations on curve secp256k1.
+ .
+ NB! This library is intended to be
+ the highest quality publicly available library
+ for cryptography on the secp256k1 curve.
+ However, the primary focus of its development has been
+ for usage in the Bitcoin system
+ and usage unlike Bitcoin's may be less well tested, verified,
+ or suffer from a less well thought out interface.
+ Correct usage requires some care and consideration
+ that the library is fit for your application's purpose.
+ .
+ Features:
+  * secp256k1 ECDSA signing/verification and key generation.
+  * Additive and multiplicative tweaking of secret/public keys.
+  * Serialization/parsing of secret keys, public keys, signatures.
+  * Constant time, constant memory access signing and public key generation.
+  * Derandomized ECDSA (via RFC6979 or with a caller provided function.)
+  * Very efficient implementation.
+  * Suitable for embedded systems.
+  * Optional module for public key recovery.
+  * Optional module for ECDH key exchange.
+
+Package: libsecp256k1-2-iog
+Source: libsecp256k1-iog
+Version: 0.3.2
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 1231
+Depends: libc6 (>= 2.17)
+Conflicts: libsecp256k1-2
+Replaces: libsecp256k1-2
+Provides: libsecp256k1-2 (= 0.3.2)
+Filename: ./libsecp256k1-2-iog_0.3.2_arm64.deb
+Size: 1164032
+MD5sum: 8f7d01f7d9d88bc9a8f459610fe14b77
+SHA1: 9b505235cebd7c255acf9e8c079e0195a21c1099
+SHA256: 824b9d2bcf3dca967e69805fa83aeea61f4f0b7057ea9c5200f60681494e0f83
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/bitcoin/secp256k1
+Description: library for EC operations on curve secp256k1
+ An optimized C library for EC operations on curve secp256k1.
+ .
+ NB! This library is intended to be
+ the highest quality publicly available library
+ for cryptography on the secp256k1 curve.
+ However, the primary focus of its development has been
+ for usage in the Bitcoin system
+ and usage unlike Bitcoin's may be less well tested, verified,
+ or suffer from a less well thought out interface.
+ Correct usage requires some care and consideration
+ that the library is fit for your application's purpose.
+ .
+ Features:
+  * secp256k1 ECDSA signing/verification and key generation.
+  * Additive and multiplicative tweaking of secret/public keys.
+  * Serialization/parsing of secret keys, public keys, signatures.
+  * Constant time, constant memory access signing and public key generation.
+  * Derandomized ECDSA (via RFC6979 or with a caller provided function.)
+  * Very efficient implementation.
+  * Suitable for embedded systems.
+  * Optional module for public key recovery.
+  * Optional module for ECDH key exchange.
+
+Package: libsecp256k1-dev-iog
+Source: libsecp256k1-iog
+Version: 0.3.2
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 1273
+Depends: libsecp256k1-2-iog (= 0.3.2), pkg-config
+Conflicts: libsecp256k1-dev
+Replaces: libsecp256k1-dev
+Provides: libsecp256k1-dev (= 0.3.2)
+Filename: ./libsecp256k1-dev-iog_0.3.2_amd64.deb
+Size: 1168016
+MD5sum: 4c045ca5511c7bca6cee6a92a1099c5a
+SHA1: 586085b395035f26516f5fe8b0c6bff90b2aa8af
+SHA256: ab4bf0df918f335473bf5a86e51cc9ad43fa85a8dbb300c1f73f9cc4dedab2fc
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/bitcoin/secp256k1
+Description: library for EC operations on curve secp256k1 - development headers
+ An optimized C library for EC operations on curve secp256k1.
+ .
+ NB! This library is intended to be
+ the highest quality publicly available library
+ for cryptography on the secp256k1 curve.
+ However, the primary focus of its development has been
+ for usage in the Bitcoin system
+ and usage unlike Bitcoin's may be less well tested, verified,
+ or suffer from a less well thought out interface.
+ Correct usage requires some care and consideration
+ that the library is fit for your application's purpose.
+ .
+ Features:
+  * secp256k1 ECDSA signing/verification and key generation.
+  * Additive and multiplicative tweaking of secret/public keys.
+  * Serialization/parsing of secret keys, public keys, signatures.
+  * Constant time, constant memory access signing and public key generation.
+  * Derandomized ECDSA (via RFC6979 or with a caller provided function.)
+  * Very efficient implementation.
+  * Suitable for embedded systems.
+  * Optional module for public key recovery.
+  * Optional module for ECDH key exchange.
+ .
+ This package provides header files for developing your applications to
+ use libbitcoin template engine.
+
+Package: libsecp256k1-dev-iog
+Source: libsecp256k1-iog
+Version: 0.3.2
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 1287
+Depends: libsecp256k1-2-iog (= 0.3.2), pkg-config
+Conflicts: libsecp256k1-dev
+Replaces: libsecp256k1-dev
+Provides: libsecp256k1-dev (= 0.3.2)
+Filename: ./libsecp256k1-dev-iog_0.3.2_arm64.deb
+Size: 1180412
+MD5sum: f1d7df6a1f2dc69dee154b68e39d2f37
+SHA1: 2e33ec6df617729717f5c10e2157a553eebde879
+SHA256: 6243480f35009da5095142f9e694135f20a8e14d2a62649ac81ddb4eac4f2386
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/bitcoin/secp256k1
+Description: library for EC operations on curve secp256k1 - development headers
+ An optimized C library for EC operations on curve secp256k1.
+ .
+ NB! This library is intended to be
+ the highest quality publicly available library
+ for cryptography on the secp256k1 curve.
+ However, the primary focus of its development has been
+ for usage in the Bitcoin system
+ and usage unlike Bitcoin's may be less well tested, verified,
+ or suffer from a less well thought out interface.
+ Correct usage requires some care and consideration
+ that the library is fit for your application's purpose.
+ .
+ Features:
+  * secp256k1 ECDSA signing/verification and key generation.
+  * Additive and multiplicative tweaking of secret/public keys.
+  * Serialization/parsing of secret keys, public keys, signatures.
+  * Constant time, constant memory access signing and public key generation.
+  * Derandomized ECDSA (via RFC6979 or with a caller provided function.)
+  * Very efficient implementation.
+  * Suitable for embedded systems.
+  * Optional module for public key recovery.
+  * Optional module for ECDH key exchange.
+ .
+ This package provides header files for developing your applications to
+ use libbitcoin template engine.
+
+Package: libsodium-dev-iog
+Source: libsodium-iog
+Version: 1.0.18
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 859
+Depends: libsodium23-iog (= 1.0.18)
+Conflicts: libsodium-dev
+Replaces: libsodium-dev
+Provides: libsodium-dev (= 1.0.18)
+Filename: ./libsodium-dev-iog_1.0.18_amd64.deb
+Size: 180620
+MD5sum: 04b730fedcca42165e7805512e537bc2
+SHA1: d6e211dfb4a23a5327fbea422a766c068f90a246
+SHA256: f89ccf7ad3a6bc48abe937cef443117549f25e5e8dfa3655ed270315991452e6
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.libsodium.org/
+Description: Network communication, cryptography and signaturing library - headers
+ NaCl (pronounced "salt") is a new easy-to-use high-speed software library for
+ network communication, encryption, decryption, signatures, etc.
+ .
+ NaCl's goal is to provide all of the core operations needed to build
+ higher-level cryptographic tools.
+ .
+ Sodium is a portable, cross-compilable, installable, packageable fork of NaCl,
+ with a compatible API.
+ .
+ This package provides development headers needed for applications that use
+ libsodium.
+
+Package: libsodium-dev-iog
+Source: libsodium-iog
+Version: 1.0.18
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 728
+Depends: libsodium23-iog (= 1.0.18)
+Conflicts: libsodium-dev
+Replaces: libsodium-dev
+Provides: libsodium-dev (= 1.0.18)
+Filename: ./libsodium-dev-iog_1.0.18_arm64.deb
+Size: 136268
+MD5sum: 645a94918a8a76a25c20bb3aebff8c60
+SHA1: 67c6b57fdfe1846c5a8300132cbc4db9ce653ec8
+SHA256: 605484716b7caba7118a599f8181ef1b00fc721a409db586afab3484a269d932
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.libsodium.org/
+Description: Network communication, cryptography and signaturing library - headers
+ NaCl (pronounced "salt") is a new easy-to-use high-speed software library for
+ network communication, encryption, decryption, signatures, etc.
+ .
+ NaCl's goal is to provide all of the core operations needed to build
+ higher-level cryptographic tools.
+ .
+ Sodium is a portable, cross-compilable, installable, packageable fork of NaCl,
+ with a compatible API.
+ .
+ This package provides development headers needed for applications that use
+ libsodium.
+
+Package: libsodium23-iog
+Source: libsodium-iog
+Version: 1.0.18
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 399
+Depends: libc6 (>= 2.34)
+Conflicts: libsodium23
+Replaces: libsodium23
+Provides: libsodium23 (= 1.0.18)
+Filename: ./libsodium23-iog_1.0.18_amd64.deb
+Size: 153544
+MD5sum: 6294454d21bd9225b8262a97fe9a659b
+SHA1: b666a8be954d277013446b09bc7df6c19fcd55de
+SHA256: 10fd6be8f6a1de3721708c68331e1aa492b82cc2c114224db9c675d7245877f2
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.libsodium.org/
+Description: Network communication, cryptography and signaturing library
+ NaCl (pronounced "salt") is a new easy-to-use high-speed software library for
+ network communication, encryption, decryption, signatures, etc.
+ .
+ NaCl's goal is to provide all of the core operations needed to build
+ higher-level cryptographic tools.
+ .
+ Sodium is a portable, cross-compilable, installable, packageable fork of NaCl,
+ with a compatible API.
+
+Package: libsodium23-iog
+Source: libsodium-iog
+Version: 1.0.18
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 335
+Depends: libc6 (>= 2.34)
+Conflicts: libsodium23
+Replaces: libsodium23
+Provides: libsodium23 (= 1.0.18)
+Filename: ./libsodium23-iog_1.0.18_arm64.deb
+Size: 108448
+MD5sum: efed8224f141e1865dd7fbe42c8bda65
+SHA1: 14cacd7f5c9b8c303f595d8a8c642ed4a2b17e7d
+SHA256: ec77e091eaf3cbfdfd252a38ab32936e0aa9802a03ff4f250774320fd8a20aff
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://www.libsodium.org/
+Description: Network communication, cryptography and signaturing library
+ NaCl (pronounced "salt") is a new easy-to-use high-speed software library for
+ network communication, encryption, decryption, signatures, etc.
+ .
+ NaCl's goal is to provide all of the core operations needed to build
+ higher-level cryptographic tools.
+ .
+ Sodium is a portable, cross-compilable, installable, packageable fork of NaCl,
+ with a compatible API.
+
+Package: mithril-aggregator
+Source: mithril
+Version: 2543.1
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 32224
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), adduser, curl, jq
+Filename: ./mithril-aggregator_2543.1_amd64.deb
+Size: 8679132
+MD5sum: 202656949ca49692f5495f72da3395ab
+SHA1: 79f28fb9425a8d125e404a7343e116038437a0f9
+SHA256: c47174ed7d17b705af2ada5e9ba4174bee9de3225f25814528caa5a3ee80d2a0
+Section: misc
+Priority: optional
+Homepage: https://github.com/input-output-hk/mithril
+Description: Aggregator for stake-based threshold multi-signatures on Cardano.
+ A protocol that enables stakeholders in a proof-of-stake (PoS) blockchain
+ network to individually sign messages, which are then aggregated into a
+ multi-signature, guaranteeing that they represent a minimum share of the
+ total stake.
+
+Package: mithril-aggregator
+Source: mithril
+Version: 2543.1
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 29440
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), adduser, curl, jq
+Filename: ./mithril-aggregator_2543.1_arm64.deb
+Size: 8340004
+MD5sum: 9fefc0f9e275e52f43bb4bf8f10bf66a
+SHA1: 8d09f03aeb116f189faa4e73cf6e428c042c4c74
+SHA256: 0e7fa9ba2c33e183dee83cdc411be68f8e09e385dd6649f45d4dd2f9660dad16
+Section: misc
+Priority: optional
+Homepage: https://github.com/input-output-hk/mithril
+Description: Aggregator for stake-based threshold multi-signatures on Cardano.
+ A protocol that enables stakeholders in a proof-of-stake (PoS) blockchain
+ network to individually sign messages, which are then aggregated into a
+ multi-signature, guaranteeing that they represent a minimum share of the
+ total stake.
+
+Package: mithril-client
+Source: mithril
+Version: 2543.1
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 19052
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: ./mithril-client_2543.1_amd64.deb
+Size: 5373388
+MD5sum: 36e08d3fe39704a0f4452cb5c05e5b68
+SHA1: 69398dbeead7aae41cd8a282e4cc5a0876b43e2b
+SHA256: d8291d61f8fb325ae37cc5f585910032265d6db4e79e4e0bf1e54d2b5fc9d077
+Section: misc
+Priority: optional
+Homepage: https://github.com/input-output-hk/mithril
+Description: Client for stake-based threshold multi-signatures on Cardano.
+ A protocol that enables stakeholders in a proof-of-stake (PoS) blockchain
+ network to individually sign messages, which are then aggregated into a
+ multi-signature, guaranteeing that they represent a minimum share of the
+ total stake.
+
+Package: mithril-client
+Source: mithril
+Version: 2543.1
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 17200
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: ./mithril-client_2543.1_arm64.deb
+Size: 5391820
+MD5sum: 166892ae26b71201732d6c98e1bf7255
+SHA1: b70184d8aef3385bc28d87bad6d8fdf508bd3d59
+SHA256: 96dd4be99239bc53c1aef3f2970102ce4c909110879f6681324fe935ed0ff14b
+Section: misc
+Priority: optional
+Homepage: https://github.com/input-output-hk/mithril
+Description: Client for stake-based threshold multi-signatures on Cardano.
+ A protocol that enables stakeholders in a proof-of-stake (PoS) blockchain
+ network to individually sign messages, which are then aggregated into a
+ multi-signature, guaranteeing that they represent a minimum share of the
+ total stake.
+
+Package: mithril-signer
+Source: mithril
+Version: 2543.1
+Architecture: amd64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 22002
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), adduser, curl, jq
+Filename: ./mithril-signer_2543.1_amd64.deb
+Size: 6298184
+MD5sum: 5c1d17c69667b177fdcf58c1288ac312
+SHA1: 6e593a723a17b2ad3d006fe72c61ee2de986f856
+SHA256: f7f741462ca0fefbf9b06e529b3d5853652b034a5ee66d261ae543aef5a505f7
+Section: misc
+Priority: optional
+Homepage: https://github.com/input-output-hk/mithril
+Description: Signer for stake-based threshold multi-signatures on Cardano.
+ A protocol that enables stakeholders in a proof-of-stake (PoS) blockchain
+ network to individually sign messages, which are then aggregated into a
+ multi-signature, guaranteeing that they represent a minimum share of the
+ total stake.
+
+Package: mithril-signer
+Source: mithril
+Version: 2543.1
+Architecture: arm64
+Maintainer: builder <builder@terminada.io>
+Installed-Size: 19982
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), adduser, curl, jq
+Filename: ./mithril-signer_2543.1_arm64.deb
+Size: 6229800
+MD5sum: cde8ebc23d2c6aaae5599d78475eb761
+SHA1: 24a3ca1148cb7fd32157f33cd9c40d8857471d52
+SHA256: 5358488de9065e5f17a3fd6bc756c82b0b285a42a0b62fe6ffb066f50368d9ef
+Section: misc
+Priority: optional
+Homepage: https://github.com/input-output-hk/mithril
+Description: Signer for stake-based threshold multi-signatures on Cardano.
+ A protocol that enables stakeholders in a proof-of-stake (PoS) blockchain
+ network to individually sign messages, which are then aggregated into a
+ multi-signature, guaranteeing that they represent a minimum share of the
+ total stake.
+
